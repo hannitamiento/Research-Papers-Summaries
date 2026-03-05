@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Research Papers Summaries</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Research Papers Summaries</h1>
+        <p>Track your paper summaries, annotations, and insights in one place.</p>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel form-panel">
+        <h2>Add a paper note</h2>
+        <form id="paper-form">
+          <label>
+            Title
+            <input type="text" name="title" required />
+          </label>
+
+          <label>
+            Authors
+            <input type="text" name="authors" placeholder="Jane Doe, John Roe" required />
+          </label>
+
+          <div class="two-col">
+            <label>
+              Year
+              <input type="number" name="year" min="1900" max="2100" required />
+            </label>
+            <label>
+              Journal / Venue
+              <input type="text" name="venue" required />
+            </label>
+          </div>
+
+          <label>
+            DOI / URL
+            <input type="url" name="link" placeholder="https://..." />
+          </label>
+
+          <label>
+            Tags (comma separated)
+            <input type="text" name="tags" placeholder="nlp, transformers, review" />
+          </label>
+
+          <label>
+            One-sentence summary
+            <textarea name="summary" rows="2" required></textarea>
+          </label>
+
+          <label>
+            Key findings
+            <textarea name="findings" rows="3" required></textarea>
+          </label>
+
+          <label>
+            Limitations
+            <textarea name="limitations" rows="2"></textarea>
+          </label>
+
+          <label>
+            Personal notes / annotations
+            <textarea name="notes" rows="4"></textarea>
+          </label>
+
+          <button type="submit">Save note</button>
+        </form>
+      </section>
+
+      <section class="panel list-panel">
+        <div class="list-header">
+          <h2>Your library</h2>
+          <button id="seed-data" class="secondary">Load sample notes</button>
+        </div>
+
+        <div class="filters">
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Search by title, author, tags, or summary"
+          />
+          <select id="tag-filter">
+            <option value="">All tags</option>
+          </select>
+        </div>
+
+        <p id="count" class="muted"></p>
+        <div id="notes-list" class="notes-list"></div>
+      </section>
+    </main>
+
+    <template id="note-card-template">
+      <article class="note-card">
+        <h3 class="note-title"></h3>
+        <p class="note-meta"></p>
+        <p class="note-summary"></p>
+        <div class="tags"></div>
+        <details>
+          <summary>Details</summary>
+          <p><strong>Findings:</strong> <span class="note-findings"></span></p>
+          <p><strong>Limitations:</strong> <span class="note-limitations"></span></p>
+          <p><strong>Notes:</strong> <span class="note-notes"></span></p>
+          <p><strong>Link:</strong> <a class="note-link" target="_blank" rel="noopener noreferrer"></a></p>
+        </details>
+        <button class="danger delete-note" type="button">Delete</button>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
