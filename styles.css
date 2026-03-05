@@ -2,10 +2,10 @@
   color-scheme: light;
   --bg: #f6f8fb;
   --panel: #ffffff;
-  --text: #1a2433;
-  --muted: #5a6679;
-  --accent: #2f6fed;
-  --accent-dark: #1f58c6;
+  --text: #3e1e30;
+  --muted: #764b62;
+  --accent: #e955ab;
+  --accent-dark: #d13b97;
   --danger: #ba2d2d;
   --border: #d8deea;
 }
