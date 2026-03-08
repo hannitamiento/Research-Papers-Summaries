@@ -37,6 +37,24 @@ const seedNotes = [
     notes: "Good source to complement application-heavy deep learning papers.",
     createdAt: new Date().toISOString(),
   },
+  {
+    id: crypto.randomUUID(),
+    title: "Synthetic Seismograms Generated on a Two-Layer Geological Model",
+    authors: "Aki, Richards",
+    year: 1980,
+    venue: "Quantitative Seismology",
+    link: "",
+    tags: ["geophysics", "seismology", "forward-modeling"],
+    summary:
+      "Demonstrates how body-wave travel times and amplitudes can be modeled in a simplified two-layer Earth to produce interpretable synthetic seismograms.",
+    findings:
+      "Shows that interface contrast and layer thickness strongly control reflected and refracted arrivals, enabling parameter sensitivity studies before field inversion.",
+    limitations:
+      "Two-layer assumptions neglect lateral heterogeneity, attenuation, and complex anisotropy seen in real subsurface environments.",
+    notes:
+      "Useful teaching example for validating picking workflows and understanding how model parameters map to waveform features.",
+    createdAt: new Date().toISOString(),
+  },
 ];
 
 function loadNotes() {
